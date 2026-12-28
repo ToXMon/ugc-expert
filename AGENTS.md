@@ -25,6 +25,7 @@ The owner's build-in-public transformation into an **AI-UGC expert** (AI-generat
 | `docs/03-ideabrowser.md` | Product/offer ideas, incl. idea 8179 (AI Ad QA Platform) whose rubric doubles as the QA checklist |
 | `docs/04-julian-goldie.md` | Distribution layer: SEO/GEO resources, course module map, signup status |
 | `docs/05-tools-and-templates.md` | Prompt frameworks, tool list, craft rules for shipping the first ads |
+| `docs/06-ai-video-craft.md` | Making the avatar's shots cinema-grade: free AI filmmaking courses + the consistency methods |
 
 ## How to edit this repo
 

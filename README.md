@@ -21,6 +21,7 @@ One avatar, one pipeline, one vertical:
 4. [docs/05-tools-and-templates.md](docs/05-tools-and-templates.md) - prompt frameworks and craft rules to ship the first ads
 5. [docs/03-ideabrowser.md](docs/03-ideabrowser.md) - where the product ideas sit, including a QA rubric to steal
 6. [docs/04-julian-goldie.md](docs/04-julian-goldie.md) - the distribution layer: SEO/GEO so the work gets found
+7. [docs/06-ai-video-craft.md](docs/06-ai-video-craft.md) - the craft layer: keeping the avatar's shots out of the AI-slop bucket
 
 ## The stack in one line
 
